@@ -20,6 +20,7 @@ Bonum.TV.hu
 CNN.Prima.News.cz
 Cartoon.Network.cz
 Cartoonito.cz
+DAJTO.HD.sk
 DVTV.Extra.cz
 Dikh.TV.hu
 Discovery.Channel.cz
@@ -27,6 +28,7 @@ Discovery.Channel.hu
 Disney.Channel.cz
 Disney.Channel.hu
 Disney.Junior.cz
+Doma.HD.sk
 Duna.TV.hu
 Dvojka.HD.sk
 Epic.Drama.cz
@@ -66,6 +68,10 @@ History2.cz
 ID.cz
 ID:.Investigation.Discovery.hu
 Izaura.TV.hu
+JOJ.HD.sk
+JOJ.KRIMI.cz
+JOJ.ŠPORT.HD.sk
+JOJ.Šport.2.cz
 Jednotka.HD.sk
 Jihočeská.televize.cz
 JimJam.hu
@@ -79,6 +85,7 @@ Love.Nature.cz
 Lux.TV.HD.sk
 Magyar.Mozi.TV.hu
 Markíza.HD.sk
+Markíza.KRIMI.HD.sk
 Markíza.Klasik.HD.sk
 Match.4.hu
 Max4.hu
@@ -108,6 +115,7 @@ Noe.cz
 OzoneTv.hu
 POLAR.cz
 Paprika.cz
+Plus.HD.sk
 Prima.COOL.SK.HD.sk
 Prima.Cool.cz
 Prima.KRIMI.SK.cz
